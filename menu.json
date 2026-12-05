@@ -1,10 +1,10 @@
 {
   "ok": true,
   "spreadsheetId": "1LMcpaJeYDANvdMHdApd6LR0DdOEUlrtDQCp6PfvvwUM",
-  "updatedAt": "2026-12-05T01:05:10.516Z",
+  "updatedAt": "2026-12-05T01:20:10.521Z",
   "sheets": {
     "Menu": {
-      "rows": 52,
+      "rows": 54,
       "data": [
         {
           "Категория": "Меню",
@@ -317,6 +317,18 @@
           "Название": "Frozen Syrniki 9 pieces",
           "Цена (AED)": 69,
           "_rowIndex": 53
+        },
+        {
+          "Категория": "Sauce",
+          "Название": "Sour cream",
+          "Цена (AED)": 3,
+          "_rowIndex": 54
+        },
+        {
+          "Категория": "Sauce",
+          "Название": "Ketchup",
+          "Цена (AED)": 3,
+          "_rowIndex": 55
         }
       ]
     },
